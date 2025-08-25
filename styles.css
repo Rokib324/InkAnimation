@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    background-color: #000;
+    color: #fff;
+}
+
+.banner {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.banner .content .title {
+    font-family: 'Hallowed Grounds';
+    font-size: 6rem;
+}
+
+.banner .content p {
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.banner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url(./images/bg.jpg);
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+
+    mask-image: url(./images/ink_lv2.gif);
+    mask-size: cover;
+    mask-position: center;
+}
+
